@@ -1,11 +1,7 @@
-<!-- ===================== BANNER ===================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0A3069,100:1F6FEB&height=220&section=header&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Teach&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0550AE,100:218BFF&height=220&section=header&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Teach&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />
-    <img width="100%" alt="Learn, Build, Teach banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0550AE,100:218BFF&height=220&section=header&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Teach&fontSize=38&fontColor=FFFFFF&fontAlignY=38" />
-  </picture>
-</div>
+<!-- ===================== HEADER BANNER ===================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:388BFD&height=220&section=header&text=Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Teach&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Learn, Build, Teach banner" />
+</p>
 
 <!-- ===================== TITLE ===================== -->
 <h1 align="center">Hey there, I'm Amjath_Akm 👋</h1>
@@ -16,12 +12,12 @@
 
 <p align="center">
   <a href="https://github.com/amjathakm-01?tab=followers">
-    <img src="https://img.shields.io/github/followers/amjathakm-01?label=Followers&style=for-the-badge&logo=github&color=0969DA&labelColor=0A3069" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/amjathakm-01?label=Followers&style=for-the-badge&logo=github&color=388BFD&labelColor=0969DA" alt="GitHub followers" />
   </a>
   <a href="https://github.com/amjathakm-01?tab=repositories">
-    <img src="https://img.shields.io/github/stars/amjathakm-01?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&color=1F6FEB&labelColor=0A3069" alt="Total GitHub stars" />
+    <img src="https://img.shields.io/github/stars/amjathakm-01?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&color=388BFD&labelColor=0969DA" alt="Total GitHub stars" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=amjathakm-01&label=Profile+Views&style=for-the-badge&color=0550AE" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=amjathakm-01&label=Profile+Views&style=for-the-badge&color=0969DA" alt="Profile views" />
 </p>
 
 <br />
@@ -106,11 +102,9 @@
     <img src="https://img.shields.io/badge/Instagram-akm.amjath-1F6FEB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:amjathakm99@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-0550AE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-388BFD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-<!-- Add X, TikTok and YouTube badges here when you have the links -->
 
 <br />
 
@@ -118,5 +112,5 @@
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0550AE,100:218BFF&height=130&section=footer" alt="Blue waving footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:388BFD&height=130&section=footer" alt="Blue waving footer" />
 </p>
